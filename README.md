@@ -1,4 +1,3 @@
-<a rel="me" href="https://techhub.social/@ryantcool"></a>
 <p align="center"> Powered by:</p>
 <p align="center">
   <a href="https://giphy.com/EmiBee">
